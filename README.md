@@ -1,12 +1,8 @@
-<!-- ANIMATED HEADER BANNER -->
+<!-- HEADER & ANIMATED TYPING -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070C18,50:0052CC,100:38BDF8&height=210&section=header&text=Raza%20Ikhsan%20Al%20Fitrah&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Tuan%20CEO%20%7C%20Full-Stack%20Digital%20Entrepreneur%20%26%20AI%20Solutions%20Specialist&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Raza Ikhsan Al Fitrah Header" />
-</div>
-
-<!-- ANIMATED TYPING EFFECT -->
-<div align="center">
+  <h1>🚀 Hi there, I'm Raza Ikhsan Al Fitrah (Tuan CEO)</h1>
   <a href="https://www.azaadesignsid.site/" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Full-Stack+Digital+Entrepreneur+%7C+Founder+Azaadesigns+ID;Web+Developer+%26+AI+Workflow+Automation+Specialist;Lead+Trainer+Gemini+Academy+%E2%80%A2+Finalis+GSA+2026;SINTA+%26+Garuda+Indexed+Author+%E2%80%A2+Kominfo+SEMA+STTISS;Santri+Values+%C3%97+Engineering+Rigor" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Full-Stack+Digital+Entrepreneur+%7C+Founder+Azaadesigns+ID;Web+Developer+%26+AI+Workflow+Automation+Specialist;Lead+Trainer+Gemini+Academy+%E2%80%A2+Finalis+GSA+2026;SINTA+%26+Garuda+Indexed+Author+%E2%80%A2+Kominfo+SEMA+STTISS;Santri+Values+%C3%97+Engineering+Rigor" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,7 +10,7 @@
   <em>Menjembatani baris kode modern dengan pertumbuhan bisnis riil — merancang arsitektur web mandiri dan pipeline otomasi AI yang memangkas biaya operasional hingga 60%+ tanpa ketergantungan pada SaaS pihak ketiga yang mahal.</em>
 </p>
 
-<!-- INTERACTIVE ACTION BADGES -->
+<!-- INTERACTIVE ACTION & LIVE STATS BADGES -->
 <div align="center">
   <a href="https://www.azaadesignsid.site/" target="_blank">
     <img src="https://img.shields.io/badge/Ecosystem-Azaadesigns_ID-0052CC?style=for-the-badge&logo=vercel&logoColor=white" alt="Website Azaadesigns ID" />
@@ -36,6 +32,8 @@
   </a>
   <br /><br />
   <img src="https://komarev.com/ghpvc/?username=Tuan-Raza&label=Profile%20Views&color=0052CC&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Tuan-Raza?label=Followers&style=for-the-badge&color=0052CC&labelColor=0D1527&logo=github" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/Tuan-Raza?affiliations=OWNER&style=for-the-badge&color=F59E0B&labelColor=0D1527&logo=github" alt="GitHub Stars" />
 </div>
 
 ---
@@ -140,17 +138,14 @@ Perjalanan saya dimulai sejak kelas 1 SMA di lingkungan pondok pesantren (**MA N
 ---
 
 ### 📈 GitHub Analytics & Activity
+
+<!-- ANIMASI SNAKE KONTRIBUSI (SUDAH DIARAHKAN KE REPO TUAN-CEO) -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Raza/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Raza/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Raza/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Ceo/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Ceo/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Ceo/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-</div>
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Tuan-Raza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=38BDF8&icon_color=0052CC&text_color=FFFFFF" alt="Raza's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tuan-Raza&layout=compact&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=38BDF8&text_color=FFFFFF" alt="Top Languages" />
 </div>
 
 <br />
@@ -180,8 +175,3 @@ Perjalanan saya dimulai sejak kelas 1 SMA di lingkungan pondok pesantren (**MA N
 | ▶️ **YouTube** | [Chanel Cacan (@chanel_cacan)](https://www.youtube.com/@chanel_cacan) · [@azaadesigns_id](https://www.youtube.com/@azaadesigns_id) · [@chanelaffiliate_id](https://www.youtube.com/@chanelaffiliate_id) |
 | 💬 **WhatsApp Bisnis** | [+62 812-9998-9695](https://wa.me/6281299989695) |
 | 📧 **Email Resmi** | `azaadesigns.id@gmail.com` · `azzyycans@gmail.com` |
-
-<!-- ANIMATED FOOTER WAVE -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0052CC,100:070C18&height=120&section=footer" width="100%" alt="Footer Wave" />
-</div>
