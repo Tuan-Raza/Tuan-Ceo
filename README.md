@@ -140,6 +140,13 @@ Perjalanan saya dimulai sejak kelas 1 SMA di lingkungan pondok pesantren (**MA N
 ---
 
 ### 📈 GitHub Analytics & Activity
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Raza/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Raza/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Tuan-Raza/Tuan-Raza/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=Tuan-Raza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=38BDF8&icon_color=0052CC&text_color=FFFFFF" alt="Raza's GitHub Stats" />
