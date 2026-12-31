@@ -1,18 +1,41 @@
+<!-- ANIMATED HEADER BANNER -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070C18,50:0052CC,100:38BDF8&height=210&section=header&text=Raza%20Ikhsan%20Al%20Fitrah&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Tuan%20CEO%20%7C%20Full-Stack%20Digital%20Entrepreneur%20%26%20AI%20Solutions%20Specialist&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Raza Ikhsan Al Fitrah Header" />
+</div>
 
-# 🚀 Hi there, I'm Raza Ikhsan Al Fitrah (Tuan CEO)
+<!-- ANIMATED TYPING EFFECT -->
+<div align="center">
+  <a href="https://www.azaadesignsid.site/" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Full-Stack+Digital+Entrepreneur+%7C+Founder+Azaadesigns+ID;Web+Developer+%26+AI+Workflow+Automation+Specialist;Lead+Trainer+Gemini+Academy+%E2%80%A2+Finalis+GSA+2026;SINTA+%26+Garuda+Indexed+Author+%E2%80%A2+Kominfo+SEMA+STTISS;Santri+Values+%C3%97+Engineering+Rigor" alt="Typing SVG" />
+  </a>
+</div>
 
-### **Full-Stack Digital Entrepreneur | Web & AI Solutions Specialist**
+<p align="center">
+  <em>Menjembatani baris kode modern dengan pertumbuhan bisnis riil — merancang arsitektur web mandiri dan pipeline otomasi AI yang memangkas biaya operasional hingga 60%+ tanpa ketergantungan pada SaaS pihak ketiga yang mahal.</em>
+</p>
 
-*Menjembatani baris kode modern dengan pertumbuhan bisnis riil — merancang arsitektur web mandiri dan pipeline otomasi AI yang memangkas biaya operasional hingga 60%+ tanpa ketergantungan pada SaaS pihak ketiga yang mahal.*
-
-[[https://img.shields.io/badge/Ecosystem-Azaadesigns_ID-0052CC?style=for-the-badge&logo=vercel&logoColor=white]](https://www.azaadesignsid.site/)
-[[https://img.shields.io/badge/Portfolio-Interactive_Web-0D1527?style=for-the-badge&logo=googlechrome&logoColor=38BDF8]](https://portofolio-raza.lovable.app/)
-[[https://img.shields.io/badge/LinkedIn-Raza_Ikhsan_Al_Fitrah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/raza-ikhsan-al-fitrah)
-[[https://img.shields.io/badge/SINTA_Author-6810439-1E3A8A?style=for-the-badge&logo=googlescholar&logoColor=white]](https://sinta.kemdiktisaintek.go.id/authors/profile/6810439/?view=garuda)
-[[https://img.shields.io/badge/Store-Lynk.id-F59E0B?style=for-the-badge&logo=shopify&logoColor=white]](https://lynk.id/azaa_designs)
-[[https://img.shields.io/badge/WhatsApp-Consult_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white]](https://wa.me/6281299989695)
-
+<!-- INTERACTIVE ACTION BADGES -->
+<div align="center">
+  <a href="https://www.azaadesignsid.site/" target="_blank">
+    <img src="https://img.shields.io/badge/Ecosystem-Azaadesigns_ID-0052CC?style=for-the-badge&logo=vercel&logoColor=white" alt="Website Azaadesigns ID" />
+  </a>
+  <a href="https://portofolio-raza.lovable.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Interactive_Web-0D1527?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/raza-ikhsan-al-fitrah" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Raza_Ikhsan_Al_Fitrah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6810439/?view=garuda" target="_blank">
+    <img src="https://img.shields.io/badge/SINTA_Author-6810439-1E3A8A?style=for-the-badge&logo=googlescholar&logoColor=white" alt="SINTA" />
+  </a>
+  <a href="https://lynk.id/azaa_designs" target="_blank">
+    <img src="https://img.shields.io/badge/Store-Lynk.id-F59E0B?style=for-the-badge&logo=shopify&logoColor=white" alt="Lynk.id Store" />
+  </a>
+  <a href="https://wa.me/6281299989695" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-Consult_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=Tuan-Raza&label=Profile%20Views&color=0052CC&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
@@ -103,20 +126,36 @@ Perjalanan saya dimulai sejak kelas 1 SMA di lingkungan pondok pesantren (**MA N
 
 ### 🛠️ Tech Stack & Kompetensi
 
-- **Web, Mobile & Systems:** `HTML5` · `CSS3` · `Tailwind CSS` · `JavaScript (ES6+)` · `React.js` · `Next.js` · `React Native` · `Node.js` · `Express.js` · `PHP` · `MySQL` · `Supabase` · `Vercel` · `Hostinger`
-- **AI, Cloud & Automation:** `Google Gemini API` · `Google AI Studio` · `Microsoft Azure AI` · `Google Cloud Platform (GCP)` · `n8n Workflow Automation` · `Prompt Engineering` · `GitHub Copilot` · `Vibe Coding`
-- **Creative & Interactive Media:** `Canva Pro` · `CapCut Desktop` · `Adobe Express` · `Figma` · `Three.js (WebGL 3D)` · `Desain Grafis Standar SKKNI`
-- **Digital Growth & Business:** `Shopee & TikTok Affiliate (4+ Tahun)` · `Sales Funneling` · `Lynk.id Store Architecture` · `Direct-Response Copywriting` · `Community Management` · `Public Speaking`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,nextjs,nodejs,express,php,mysql,supabase,threejs,gcp,azure,figma,vercel,github,vscode&perline=9" alt="Tech Stack Icons" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/Google_Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Canva_Pro-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva Pro" />
+  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" alt="Hostinger" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-0D1527?style=for-the-badge&logo=githubcopilot&logoColor=38BDF8" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Shopee_%26_TikTok_Affiliate-EE4D2D?style=for-the-badge&logo=shopee&logoColor=white" alt="Affiliate Marketing" />
+</div>
 
 ---
 
-### 📈 GitHub Overview
+### 📈 GitHub Analytics & Activity
 
 <div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Tuan-Raza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=38BDF8&icon_color=0052CC&text_color=FFFFFF" alt="Raza's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tuan-Raza&layout=compact&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=38BDF8&text_color=FFFFFF" alt="Top Languages" />
+</div>
 
-[https://github-readme-stats.vercel.app/api?username=Tuan-Raza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=38BDF8&icon_color=0052CC&text_color=FFFFFF]
-[https://github-readme-stats.vercel.app/api/top-langs/?username=Tuan-Raza&layout=compact&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=38BDF8&text_color=FFFFFF]
+<br />
 
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tuan-Raza&theme=tokyonight&hide_border=true&background=070C18&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tuan-Raza&bg_color=070C18&color=38BDF8&line=0052CC&point=F59E0B&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </div>
 
 ---
@@ -134,3 +173,8 @@ Perjalanan saya dimulai sejak kelas 1 SMA di lingkungan pondok pesantren (**MA N
 | ▶️ **YouTube** | [Chanel Cacan (@chanel_cacan)](https://www.youtube.com/@chanel_cacan) · [@azaadesigns_id](https://www.youtube.com/@azaadesigns_id) · [@chanelaffiliate_id](https://www.youtube.com/@chanelaffiliate_id) |
 | 💬 **WhatsApp Bisnis** | [+62 812-9998-9695](https://wa.me/6281299989695) |
 | 📧 **Email Resmi** | `azaadesigns.id@gmail.com` · `azzyycans@gmail.com` |
+
+<!-- ANIMATED FOOTER WAVE -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0052CC,100:070C18&height=120&section=footer" width="100%" alt="Footer Wave" />
+</div>
